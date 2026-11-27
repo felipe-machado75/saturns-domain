@@ -51,7 +51,6 @@ button:focus-visible {
     outline-offset: 5px;
 }
 
-/* FUNDO DE ESTRELAS */
 
 #stars {
     position: fixed;
@@ -84,7 +83,6 @@ footer {
     z-index: 1;
 }
 
-/* CABEÇALHO */
 
 .header {
     position: fixed;
@@ -150,7 +148,6 @@ footer {
     width: 100%;
 }
 
-/* MENU MOBILE */
 
 .menu-toggle {
     display: none;
@@ -187,7 +184,6 @@ footer {
     transform: translateY(-7px) rotate(-45deg);
 }
 
-/* HERO SECTION */
 
 .hero {
     position: relative;
@@ -273,7 +269,6 @@ h1 span {
     font-size: 15px;
 }
 
-/* BOTÕES */
 
 .button {
     display: inline-block;
@@ -298,7 +293,6 @@ h1 span {
     box-shadow: 0 0 30px #8055B577;
 }
 
-/* COMPOSIÇÃO CÓSMICA */
 
 .hero-visual {
     position: relative;
@@ -443,7 +437,6 @@ h1 span {
     text-align: center;
 }
 
-/* INDICADOR DE ROLAGEM */
 
 .scroll-indicator {
     position: absolute;
@@ -467,7 +460,6 @@ h1 span {
     font-size: 22px;
 }
 
-/* SOBRE MIM */
 
 .about {
     text-align: center;
@@ -502,7 +494,6 @@ h1 span {
     color: var(--lavender);
 }
 
-/* RODAPÉ */
 
 footer {
     padding: 50px 20px;
@@ -533,7 +524,6 @@ footer p {
     font-size: 11px;
 }
 
-/* ANIMAÇÕES */
 
 @keyframes float {
     0%, 100% {
@@ -563,7 +553,6 @@ footer p {
     }
 }
 
-/* RESPONSIVIDADE */
 
 @media (max-width: 1024px) {
 
@@ -649,7 +638,6 @@ footer p {
 
 }
 
-/* ACESSIBILIDADE */
 
 @media (prefers-reduced-motion: reduce) {
 
@@ -666,9 +654,6 @@ footer p {
 
 }
 
-/* ========================================
-   MY UNIVERSE — SOBRE MIM
-======================================== */
 
 .section-heading {
     text-align: center;
@@ -690,7 +675,6 @@ footer p {
     margin: auto;
 }
 
-/* FOTOGRAFIA PESSOAL */
 
 .profile-container {
     position: relative;
@@ -780,7 +764,6 @@ footer p {
     margin-top: 25px;
 }
 
-/* APRESENTAÇÃO PESSOAL */
 
 .about-content {
     text-align: left;
@@ -832,7 +815,6 @@ footer p {
     box-shadow: 0 0 15px #8055B544;
 }
 
-/* CARDS DE CARACTERÍSTICAS */
 
 .personal-values {
     display: grid;
@@ -884,7 +866,6 @@ footer p {
     color: var(--muted);
 }
 
-/* FRASE CÓSMICA */
 
 .cosmic-quote {
     margin-top: 70px;
@@ -905,7 +886,6 @@ footer p {
     margin-top: 12px;
 }
 
-/* ANIMAÇÃO AO ROLAR A PÁGINA */
 
 .reveal {
     transition: opacity 0.8s ease, transform 0.8s ease;
@@ -921,7 +901,6 @@ footer p {
     transform: translateY(0);
 }
 
-/* RESPONSIVIDADE DA SEÇÃO */
 
 @media (max-width: 1024px) {
 
@@ -984,9 +963,6 @@ footer p {
 
 }
 
-/* ========================================
-   EVOLUTION — FORMAÇÃO E HABILIDADES
-======================================== */
 
 .evolution {
     position: relative;
@@ -1013,7 +989,6 @@ footer p {
     font-size: 14px;
 }
 
-/* CONSTELAÇÃO DECORATIVA */
 
 .knowledge-constellation {
     max-width: 600px;
@@ -1044,7 +1019,6 @@ footer p {
     font-size: 10px;
 }
 
-/* CARDS DE HABILIDADES */
 
 .skills-grid {
     display: grid;
@@ -1119,7 +1093,6 @@ footer p {
     line-height: 1.9;
 }
 
-/* TECNOLOGIAS E FERRAMENTAS */
 
 .skill-tags {
     display: flex;
@@ -1141,7 +1114,6 @@ footer p {
     font-size: 11px;
 }
 
-/* TRAJETÓRIA ACADÊMICA */
 
 .journey {
     max-width: 900px;
@@ -1156,7 +1128,6 @@ footer p {
     margin: 15px 0;
 }
 
-/* LINHA DO TEMPO */
 
 .timeline {
     position: relative;
@@ -1252,7 +1223,6 @@ footer p {
     line-height: 1.9;
 }
 
-/* RESPONSIVIDADE */
 
 @media (max-width: 1024px) {
 
@@ -1332,9 +1302,6 @@ footer p {
 
 }
 
-/* ========================================
-   CONSTELLATIONS — PROJETOS
-======================================== */
 
 .projects {
     padding: 110px 8%;
@@ -1354,7 +1321,6 @@ footer p {
     font-size: 14px;
 }
 
-/* FILTROS */
 
 .project-filters {
     display: flex;
@@ -1395,7 +1361,6 @@ footer p {
     color: var(--muted);
 }
 
-/* GRID DE PROJETOS */
 
 .projects-grid {
     display: grid;
@@ -1426,7 +1391,6 @@ footer p {
     box-shadow: 0 10px 40px #8055B533;
 }
 
-/* CAPAS DOS PROJETOS */
 
 .project-cover {
     position: relative;
@@ -1509,7 +1473,6 @@ footer p {
     transform: scale(1.05);
 }
 
-/* CONTEÚDO DOS CARDS */
 
 .project-content {
     display: flex;
@@ -1540,7 +1503,6 @@ footer p {
     margin-bottom: 20px;
 }
 
-/* TAGS */
 
 .project-tags {
     display: flex;
@@ -1561,7 +1523,6 @@ footer p {
     font-size: 10px;
 }
 
-/* BOTÃO DE DETALHES */
 
 .project-link {
     align-self: flex-start;
@@ -1582,7 +1543,6 @@ footer p {
     transform: translateX(4px);
 }
 
-/* ANIMAÇÃO DOS FILTROS */
 
 .project-card.filter-animation {
     animation: projectEntrance 0.4s ease;
@@ -1602,7 +1562,6 @@ footer p {
 
 }
 
-/* JANELA DE DETALHES */
 
 .project-modal {
     position: fixed;
@@ -1683,7 +1642,6 @@ footer p {
     margin-top: 15px;
 }
 
-/* RESPONSIVIDADE */
 
 @media (max-width: 1024px) {
 
@@ -1742,9 +1700,6 @@ footer p {
 
 }
 
-/* ========================================
-   BEYOND THE ORBIT — HOBBIES
-======================================== */
 
 .hobbies {
     position: relative;
@@ -1772,7 +1727,6 @@ footer p {
     line-height: 1.9;
 }
 
-/* GRID DE HOBBIES */
 
 .hobbies-grid {
     display: grid;
@@ -1800,7 +1754,6 @@ footer p {
     box-shadow: 0 10px 40px #8055B533;
 }
 
-/* CAPAS DOS HOBBIES */
 
 .hobby-cover {
     position: relative;
@@ -1902,7 +1855,6 @@ footer p {
     z-index: 4;
 }
 
-/* CONTEÚDO DOS HOBBIES */
 
 .hobby-content {
     position: relative;
@@ -1928,7 +1880,6 @@ footer p {
     font-size: 13px;
 }
 
-/* BOTÃO EXPANSÍVEL */
 
 .hobby-toggle {
     display: flex;
@@ -1959,7 +1910,6 @@ footer p {
     line-height: 1;
 }
 
-/* DETALHES EXPANSÍVEIS */
 
 .hobby-details {
     padding-top: 15px;
@@ -1999,9 +1949,6 @@ footer p {
 
 }
 
-/* ========================================
-   INSPIRAÇÃO — SAILOR SATURNO
-======================================== */
 
 .saturn-inspiration {
     display: grid;
@@ -2024,7 +1971,6 @@ footer p {
     border-radius: 12px;
 }
 
-/* COMPOSIÇÃO VISUAL */
 
 .inspiration-visual {
     position: relative;
@@ -2088,7 +2034,6 @@ footer p {
     z-index: 3;
 }
 
-/* TEXTO DA INSPIRAÇÃO */
 
 .inspiration-content {
     text-align: left;
@@ -2129,7 +2074,6 @@ footer p {
     font-size: 11px;
 }
 
-/* RESPONSIVIDADE */
 
 @media (max-width: 1024px) {
 
@@ -2191,7 +2135,6 @@ footer p {
 
 }
 
-/* ACESSIBILIDADE */
 
 @media (prefers-reduced-motion: reduce) {
 
@@ -2205,16 +2148,12 @@ footer p {
 
 }
 
-/* Ajustes de revisão 0.6.1 */
 @media (min-width: 769px) and (max-width: 1024px) {
     .header { padding-inline: 4%; }
     .navigation { gap: 16px; }
     .logo { font-size: 16px; }
 }
 
-/* ========================================
-   CONNECTION — CONTATOS
-======================================== */
 
 .connection {
     position: relative;
@@ -2243,7 +2182,6 @@ footer p {
     line-height: 1.9;
 }
 
-/* SÍMBOLO CENTRAL */
 
 .connection-visual {
     position: relative;
@@ -2334,9 +2272,6 @@ footer p {
     animation-delay: 2s;
 }
 
-/* ========================================
-   REDES SOCIAIS
-======================================== */
 
 .social-grid {
     display: grid;
@@ -2440,9 +2375,6 @@ footer p {
     cursor: default;
 }
 
-/* ========================================
-   CONTATO POR E-MAIL
-======================================== */
 
 .email-contact {
     max-width: 750px;
@@ -2515,7 +2447,6 @@ footer p {
     font-size: 12px;
 }
 
-/* ENCERRAMENTO */
 
 .connection-ending {
     margin-top: 80px;
@@ -2532,9 +2463,6 @@ footer p {
     margin-top: 25px;
 }
 
-/* ========================================
-   RODAPÉ
-======================================== */
 
 .site-footer {
     position: relative;
@@ -2655,9 +2583,6 @@ footer p {
     text-transform: uppercase;
 }
 
-/* ========================================
-   BOTÃO VOLTAR AO TOPO
-======================================== */
 
 .back-to-top {
     position: fixed;
@@ -2694,9 +2619,6 @@ footer p {
     transform: translateY(-5px);
 }
 
-/* ========================================
-   MENU — SEÇÃO ATIVA
-======================================== */
 
 .navigation a.active {
     color: var(--lavender);
@@ -2706,9 +2628,6 @@ footer p {
     width: 100%;
 }
 
-/* ========================================
-   RESPONSIVIDADE
-======================================== */
 
 @media (max-width: 1024px) {
 
@@ -2720,7 +2639,6 @@ footer p {
         padding: 30px 18px;
     }
 
-    /* Menu hambúrguer também nos tablets */
 
     .menu-toggle {
         display: flex;
@@ -2791,7 +2709,6 @@ footer p {
 
 }
 
-/* ACESSIBILIDADE */
 
 @media (prefers-reduced-motion: reduce) {
 
@@ -2818,7 +2735,6 @@ footer p {
 
 }
 
-/* Artes definitivas */
 .hero { background: radial-gradient(ellipse at 75% 45%, #35234F44, #0D0A14CC 75%), url('../images/backgrounds/cosmic-background.webp') center / cover no-repeat; }
 .connection-silhouette { position: relative; z-index: 2; width: 85%; height: 100%; object-fit: contain; filter: drop-shadow(0 0 18px #8055B588); }
 @media (max-width: 768px) { .hobby-cover { aspect-ratio: 3 / 4; } }

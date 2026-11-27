@@ -1,5 +1,4 @@
 
-// MENU RESPONSIVO
 
 const menuToggle = document.getElementById("menu-toggle");
 const navigation = document.getElementById("navigation");
@@ -43,7 +42,6 @@ document.addEventListener("keydown", function (event) {
 });
 
 
-// FUNDO DE ESTRELAS
 
 const starsContainer = document.getElementById("stars");
 
@@ -74,7 +72,6 @@ for (let i = 0; i < numberOfStars; i++) {
 }
 
 
-// ILUSTRAÇÃO DA SAILOR SATURNO
 
 const sailorImage = document.getElementById("sailor-image");
 
@@ -97,7 +94,6 @@ sailorImage.addEventListener("error", function () {
 sailorImage.src = "images/sailor-saturn/sailor-saturn-hero.png";
 
 
-// MENSAGENS CÓSMICAS
 
 const cosmicButton = document.getElementById("cosmic-button");
 
@@ -128,9 +124,6 @@ cosmicButton.addEventListener("click", function () {
 });
 
 
-// ========================================
-// FOTOGRAFIA PESSOAL
-// ========================================
 
 const profileImage = document.getElementById("profile-image");
 
@@ -159,9 +152,6 @@ if (profileImage && profilePlaceholder) {
 }
 
 
-// ========================================
-// ANIMAÇÃO AO ROLAR A PÁGINA
-// ========================================
 
 const revealElements = document.querySelectorAll(".reveal");
 
@@ -213,9 +203,6 @@ if ("IntersectionObserver" in window && !reducedMotion) {
 
 console.log("My Universe — Seção carregada!");
 
-// ========================================
-// CONSTELLATIONS — FILTROS DE PROJETOS
-// ========================================
 
 const filterButtons = document.querySelectorAll(
     ".filter-button"
@@ -237,7 +224,6 @@ filterButtons.forEach(function (button) {
 
         let visibleProjects = 0;
 
-        // Atualiza o botão selecionado
 
         filterButtons.forEach(function (item) {
 
@@ -257,7 +243,6 @@ filterButtons.forEach(function (button) {
             "true"
         );
 
-        // Filtra os projetos
 
         projectCards.forEach(function (card) {
 
@@ -288,7 +273,6 @@ filterButtons.forEach(function (button) {
 
         });
 
-        // Atualiza a quantidade de projetos
 
         projectCount.textContent =
             visibleProjects === 1
@@ -301,9 +285,6 @@ filterButtons.forEach(function (button) {
 });
 
 
-// ========================================
-// CARREGAMENTO DAS IMAGENS DOS PROJETOS
-// ========================================
 
 const projectImages = document.querySelectorAll(
     ".project-cover img"
@@ -336,9 +317,6 @@ projectImages.forEach(function (image) {
 });
 
 
-// ========================================
-// INFORMAÇÕES DOS PROJETOS
-// ========================================
 
 const projectDetails = {
 
@@ -416,9 +394,6 @@ const projectDetails = {
 };
 
 
-// ========================================
-// JANELA DE DETALHES
-// ========================================
 
 const projectModal = document.getElementById(
     "project-modal"
@@ -489,7 +464,6 @@ projectLinks.forEach(function (button) {
 });
 
 
-// FECHAR A JANELA
 
 document.getElementById(
     "close-project-modal"
@@ -508,7 +482,6 @@ document.getElementById(
 });
 
 
-// FECHAR AO CLICAR FORA
 
 projectModal.addEventListener("click", function (event) {
 
@@ -521,7 +494,6 @@ projectModal.addEventListener("click", function (event) {
 });
 
 
-// RESTAURAR A ROLAGEM E O FOCO
 
 projectModal.addEventListener("close", function () {
 
@@ -537,16 +509,12 @@ projectModal.addEventListener("close", function () {
 
 console.log("Constellations — Seção carregada!");
 
-// ========================================
-// BEYOND THE ORBIT — HOBBIES
-// ========================================
 
 const hobbyButtons = document.querySelectorAll(
     ".hobby-toggle"
 );
 
 
-// FUNÇÃO PARA ALTERAR O ESTADO DO CARD
 
 function setHobbyState(button, isOpen) {
 
@@ -583,7 +551,6 @@ function setHobbyState(button, isOpen) {
 }
 
 
-// EVENTOS DOS BOTÕES
 
 hobbyButtons.forEach(function (button) {
 
@@ -593,7 +560,6 @@ hobbyButtons.forEach(function (button) {
             button.getAttribute("aria-expanded")
             === "true";
 
-        // Fecha os outros cards
 
         hobbyButtons.forEach(function (otherButton) {
 
@@ -601,7 +567,6 @@ hobbyButtons.forEach(function (button) {
 
         });
 
-        // Abre ou fecha o card selecionado
 
         setHobbyState(button, !isOpen);
 
@@ -610,9 +575,6 @@ hobbyButtons.forEach(function (button) {
 });
 
 
-// ========================================
-// CARREGAMENTO DAS IMAGENS DOS HOBBIES
-// ========================================
 
 const hobbyImages = document.querySelectorAll(
     ".hobby-cover img"
@@ -648,9 +610,6 @@ hobbyImages.forEach(function (image) {
 });
 
 
-// ========================================
-// ILUSTRAÇÃO DE HOTARU TOMOE
-// ========================================
 
 const hotaruImage = document.getElementById(
     "hotaru-image"
@@ -687,9 +646,6 @@ if (hotaruImage) {
 
 console.log("Beyond the Orbit — Seção carregada!");
 
-// ========================================
-// CONNECTION — CONFIGURAÇÕES PESSOAIS
-// ========================================
 
 const connectionSettings = {
 
@@ -704,9 +660,6 @@ const connectionSettings = {
 };
 
 
-// ========================================
-// CONFIGURAR REDES SOCIAIS
-// ========================================
 
 const socialLinks = document.querySelectorAll(
     ".social-link"
@@ -735,9 +688,6 @@ socialLinks.forEach(function (link) {
 });
 
 
-// ========================================
-// CONFIGURAR E-MAIL
-// ========================================
 
 const contactEmail = document.getElementById(
     "contact-email"
@@ -771,9 +721,6 @@ if (personalEmail) {
 }
 
 
-// ========================================
-// COPIAR E-MAIL
-// ========================================
 
 let copyFeedbackTimer;
 
@@ -817,9 +764,6 @@ copyEmailButton.addEventListener(
 );
 
 
-// ========================================
-// ANO AUTOMÁTICO NO RODAPÉ
-// ========================================
 
 const footerYear = document.getElementById(
     "current-year"
@@ -829,9 +773,6 @@ footerYear.textContent =
     new Date().getFullYear();
 
 
-// ========================================
-// BOTÃO VOLTAR AO TOPO
-// ========================================
 
 const backToTopButton = document.getElementById(
     "back-to-top"
@@ -867,9 +808,6 @@ backToTopButton.addEventListener(
 );
 
 
-// ========================================
-// MENU — IDENTIFICAR SEÇÃO ATIVA
-// ========================================
 
 const connectionSections = Array.from(
     document.querySelectorAll("main section[id]")
@@ -898,7 +836,6 @@ function updateActiveSection() {
 
     });
 
-    // Identifica a última seção no final da página
 
     const reachedBottom =
         window.innerHeight + window.scrollY >=
@@ -936,9 +873,6 @@ function updateActiveSection() {
 }
 
 
-// ========================================
-// EVENTOS DE ROLAGEM
-// ========================================
 
 let connectionScrollScheduled = false;
 
@@ -983,9 +917,6 @@ updateBackToTop();
 updateActiveSection();
 
 
-// ========================================
-// IDENTIFICAÇÃO DA VERSÃO
-// ========================================
 
 console.log("Connection — Seção carregada!");
 
